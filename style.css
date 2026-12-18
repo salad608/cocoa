@@ -1,0 +1,10 @@
+:root {
+    --primary: rgb(117, 20, 20);
+    --primary-light: rgb(238, 99, 99);
+}
+
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: --primary-light;
+    color: --primary;
+}
