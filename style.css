@@ -1,10 +1,23 @@
 :root {
-    --primary: rgb(117, 20, 20);
-    --primary-light: rgb(238, 99, 99);
+    --primary: rgb(137, 34, 34);
+    --primary-light: rgb(234, 104, 104);
+    --primary-lighter: rgb(238, 179, 179);
+    --primary-dark: rgb(67, 20, 20);
+    --primary-darker: rgb(27, 8, 8);
+}
+
+title {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: var(--primary-dark);
+}
+
+nav {
+    background-color: linear-gradient(var(--primary-lighter), var(--primary));
+    color: var(--primary);
 }
 
 body {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    background-color: --primary-light;
-    color: --primary;
+    background-color: var(--primary-light);
+    color: var(--primary);
 }
