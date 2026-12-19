@@ -4,20 +4,26 @@
     --primary-lighter: rgb(238, 179, 179);
     --primary-dark: rgb(67, 20, 20);
     --primary-darker: rgb(27, 8, 8);
-}
-
-title {
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color: var(--primary-dark);
+    --secondary: rgb(244, 239, 230);
+    --secondary-dark: rgb(114, 144, 106);
 }
 
 nav {
-    background-color: linear-gradient(var(--primary-lighter), var(--primary));
+    background-color: linear-gradient(var(--primary-light), var(--primary));
     color: var(--primary);
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    background-color: var(--primary-light);
+    background-color: var(--primary-lighter);
     color: var(--primary);
+    align-items: center;
+}
+
+h1 {
+    color: var(--primary-dark);
 }
