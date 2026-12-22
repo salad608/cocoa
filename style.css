@@ -7,6 +7,7 @@
     --secondary: rgb(241, 220, 181);
     --secondary-dark: rgb(193, 147, 60);
     --tertiary: rgb(114, 144, 106);
+    --tertiary-dark: rgb(80, 99, 75);
 }
 
 nav {
@@ -57,4 +58,19 @@ img {
     display: block;
     margin-left: auto;
     margin-right: auto;
+}
+
+#toHistory, #toWhere, #toPresent, #toIndex {
+    background-color: var(--tertiary);
+    color: var(--primary-darker);
+    font-size: 16px;
+    border: var(--secondary);
+    border-radius: 50px;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background-color 0.5s ease, transform 0.25s ease;
+}
+
+#toHistory:hover, #toWhere:hover, #toPresent:hover, #toIndex:hover {
+    background-color: var(--tertiary-dark);
 }
