@@ -16,4 +16,4 @@ toPresent.addEventListener("click", () => {
 const toWhere=document.getElementById("toWhere");
 toWhere.addEventListener("click", () => {
     window.location.href="whereitgoes.html";
-})
+});
