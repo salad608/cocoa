@@ -59,6 +59,7 @@ h1 {
 
 img {
     height: 10%;
+    max-width: 50%;
     border: 1rem solid transparent;
     border-radius: 25px;
     background: radial-gradient(var(--secondary), var(--secondary-light));
